@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>코딩 문항 제작 · 민세진 포트폴리오</title>
+<link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <a class="brand home" href="../index.html"><b>K12 콘텐츠 제작자</b> · 민세진</a>
+    <button class="nav-toggle" aria-label="메뉴 열기"><span></span></button>
+    <div class="nav-links">
+      <a href="../index.html#projects">프로젝트</a>
+      <a class="navcta" href="../index.html#contact">연락</a>
+    </div>
+  </div>
+</nav>
+
+<header class="dhero">
+  <div class="wrap reveal">
+    <a class="back" href="../index.html#projects">← 프로젝트 목록</a>
+    <h1>코딩 문항 제작</h1>
+    <div class="one">‘정답 맞히기’가 아니라, ‘어떤 개념을 쓸지 떠올리게’ 설계한 기초 코딩 문항</div>
+    <div class="meta">
+      <div class="m"><div class="k">대상</div><div class="v">기초 파이썬·C 학습자</div></div>
+      <div class="m"><div class="k">형식</div><div class="v">문항 (100문항+)</div></div>
+      <div class="m"><div class="k">맡은 일</div><div class="v">문항 설계 · 난이도 조정</div></div>
+    </div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <div class="case reveal"><div class="lbl">문제</div><div class="body">
+      <p>기초 코딩을 배우는 학습자에게는, 개념 자료를 다 읽고도 막상 문제 앞에서 ‘이걸 어디에 써야 하지?’ 하고 멈추는 순간이 옵니다. 읽어서 아는 것과 직접 푸는 것 사이에는 생각보다 큰 틈이 있습니다.</p>
+      <p>그 틈을 메우려면, 너무 쉬워서 건너뛰게 되지도 너무 어려워서 포기하게 되지도 않는, <b>자료를 공부하면 ‘보고 풀 수 있는’ 수준</b>의 문항이 필요했습니다.</p>
+    </div></div>
+    <div class="case reveal"><div class="lbl">역할</div><div class="body">
+      <p>기초 증진 프로그램에서 학습자에게 제공되는 개념 자료를 기준으로, 그 자료를 공부하면 풀 수 있는 수준에 맞춰 문항을 출제했습니다.</p>
+      <ul>
+        <li>개념 자료에서 다룬 범위 안에서 출제해, <b>자료를 보고 적용하면 풀리도록</b> 난이도를 맞춤</li>
+        <li>단순 문법 암기가 아니라, <b>조건을 읽고 어떤 개념을 쓸지 떠올리는 흐름</b>이 드러나게 구성</li>
+        <li>기본을 확인하는 문항부터 한 단계 더 생각하게 하는 문항까지, 난이도를 단계적으로 배치</li>
+      </ul>
+    </div></div>
+    <div class="case reveal"><div class="lbl">직접 출제한 샘플</div><div class="body">
+      <p>아래는 제공된 개념 자료를 공부한 학습자가 ‘보고 풀 수 있는’ 수준으로 만든 파이썬 4지선다 문항입니다. 직접 출제한 문제 중 초안 두 개입니다.</p>
+
+      <div style="border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:14px">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><div style="font-family:var(--font-bold);font-size:15px">집합 포함 확인</div><div style="font-family:var(--font-mono);font-size:11px;color:var(--violet);background:var(--box);padding:3px 9px;border-radius:6px">난이도 1</div></div>
+        <div style="font-size:15px;margin-bottom:10px">집합(set)에서 어떤 값이 들어 있는지 확인할 때 사용하는 키워드는?</div>
+        <div style="font-family:var(--font-mono);font-size:14.5px;line-height:1.85;margin-bottom:10px">① in<br>② for<br>③ is<br>④ as</div>
+        <div style="font-family:var(--font-bold);font-size:14px;color:var(--violet);margin-bottom:8px">정답 ① in</div>
+        <div style="font-size:13.5px;line-height:1.7;color:var(--gray)"><div style="color:#1aa05a"><b>✓ ① in</b> · 집합에 요소가 존재하는지를 in 키워드로 확인합니다.</div><div>✕ ② for는 반복문에서 사용합니다.</div><div>✕ ③ is는 동일성 비교에 쓰입니다.</div><div>✕ ④ as는 별칭 지정 등에 사용됩니다.</div></div>
+      </div>
+
+      <div style="border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:14px">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><div style="font-family:var(--font-bold);font-size:15px">재귀 종료 조건</div><div style="font-family:var(--font-mono);font-size:11px;color:var(--violet);background:var(--box);padding:3px 9px;border-radius:6px">난이도 1</div></div>
+        <div style="font-size:15px;margin-bottom:10px">다음 재귀 함수에서 무한 재귀를 막는 종료 조건으로 가장 알맞은 것은?</div>
+        <div style="font-family:var(--font-mono);font-size:13.5px;background:#1c1530;color:#eee;border-radius:8px;padding:12px 14px;white-space:pre-line;line-height:1.5;margin-bottom:10px">def factorial(n):
+    if (빈칸):
+        return 1
+    else:
+        return n * factorial(n - 1)</div>
+        <div style="font-family:var(--font-mono);font-size:14.5px;line-height:1.85;margin-bottom:10px">① n == 0 or n == 1<br>② n == 2<br>③ n &gt; 1<br>④ n != 0</div>
+        <div style="font-family:var(--font-bold);font-size:14px;color:var(--violet);margin-bottom:8px">정답 ① n == 0 or n == 1</div>
+        <div style="font-size:13.5px;line-height:1.7;color:var(--gray)"><div style="color:#1aa05a"><b>✓ ① n == 0 or n == 1</b> · 0!과 1!은 1이므로 여기서 재귀를 멈춥니다.</div><div>✕ ② 0이나 1에서 멈추지 못해 구조가 맞지 않습니다.</div><div>✕ ③ 대부분 바로 종료되어 계산이 되지 않습니다.</div><div>✕ ④ n이 5 같은 값이면 바로 종료돼 로직이 깨집니다.</div></div>
+      </div>
+    </div></div>
+    <div class="case reveal"><div class="lbl">배움</div><div class="body">
+      <p>코딩 지식을 그대로 옮기는 것이 아니라, <b>학습자가 가진 자료와 수준에 맞춰 다시 설계</b>해야 교육용 문항이 된다는 것을 익혔습니다. 이 경험이 <b>컴퓨팅 사고력 테스트 → AI 리터러시 설계의 기반</b>이 됐습니다.</p>
+    </div></div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="casenav">
+    <a href="resume-web.html">← 이전: 나만의 이력서</a>
+    <a href="../index.html#projects">프로젝트 목록</a>
+    <a href="indesign.html">다음: InDesign 영어판 교재 →</a>
+  </div>
+</div>
+
+<footer>© 2026 민세진 · 엘리스 K12 콘텐츠 제작자 지원 포트폴리오</footer>
+<script src="../assets/app.js"></script>
+</body>
+</html>

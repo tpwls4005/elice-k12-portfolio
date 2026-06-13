@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>루미 · AI 리터러시 서비스 · 민세진 포트폴리오</title>
+<link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+
+<nav>
+  <div class="nav-in">
+    <a class="brand home" href="../index.html"><b>K12 콘텐츠 제작자</b> · 민세진</a>
+    <button class="nav-toggle" aria-label="메뉴 열기"><span></span></button>
+    <div class="nav-links">
+      <a href="../index.html#projects">프로젝트</a>
+      <a class="navcta" href="../index.html#contact">연락</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="dhero">
+  <div class="wrap reveal">
+    <a class="back" href="../index.html#projects">← 프로젝트 목록</a>
+    <span class="flagbadge">대표 프로젝트</span>
+    <h1>AI 리터러시 서비스 ‘루미’</h1>
+    <div class="one" style="max-width:none">초등 고학년이 스토리 속 AI 캐릭터와 대화하며, 직접 해보면서 AI를 배우는 체험형 교육 프로그램</div>
+    <div class="meta">
+      <div class="m"><div class="k">맡은 일</div><div class="v">프롬프트 수업 설계 · AI 대화 시나리오 · 바이브코딩 개발 · 파일럿 운영</div></div>
+      <div class="m"><div class="k">대상</div><div class="v">초등 고학년</div></div>
+      <div class="m"><div class="k">기간</div><div class="v">2026년 3월 14일 ~ 4월 30일</div></div>
+      <div class="m"><div class="k">성과</div><div class="v">2026 클릭온 AI 시즌1 선정</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- 1. 개요 + 내가 푼 문제 -->
+<section class="section">
+  <div class="wrap">
+    <span class="eyebrow reveal">프로젝트 개요</span>
+    <h2 class="title reveal">초등 고학년에게 ‘프롬프트’를 어떻게 가르칠까</h2>
+    <p class="lead reveal">루미는 스토리 속에서 AI 캐릭터 ‘루미’와 함께 모험하며 AI를 배우는 초등 고학년용 체험형 프로그램입니다. 학생용 AI 자료가 없는 것은 아니지만 대부분 SaaS 형태입니다. 루미는 프로그램 형태로, 학생은 쉽게 배우고 교사는 30분이 안 되는 준비로 바로 수업할 수 있게 만드는 것을 목표로 했습니다.</p>
+    <p class="lead reveal">제가 맡은 프롬프트 작성 파트에서 풀어야 했던 과제는 분명했습니다. 어른에게도 어려운 ‘맥락·구체화·구조화’를 초등학생이 어렵지 않게 익히게 하는 것이었습니다. 이 개념들은 단어 자체가 어려워서, 그 점이 초등 수업에서 가장 큰 난점이었습니다.</p>
+    <div class="preview solo reveal">
+      <a class="ph-img" href="https://www.akeoedu.com/ko/rumi" target="_blank" rel="noopener">
+        <img src="../assets/lumi.png" alt="루미 소개 페이지" />
+        <span class="cap">루미 소개 페이지 · akeoedu.com/ko/rumi ↗</span>
+      </a>
+    </div>
+    <div class="reveal" style="margin-top:24px">
+      <div class="flowlabel">프로젝트 진행 전체 흐름</div>
+      <div class="pflow">
+        <span class="st"><b>기획</b><span>무엇을·왜 가르칠지</span></span><span class="ar">›</span>
+        <span class="st"><b>설계</b><span>문장 체득형 수업</span></span><span class="ar">›</span>
+        <span class="st"><b>개발</b><span>바이브코딩으로 직접</span></span><span class="ar">›</span>
+        <span class="st"><b>검증</b><span>파일럿 2회 운영</span></span><span class="ar">›</span>
+        <span class="st"><b>개선</b><span>인터랙션 중심 재설계</span></span><span class="ar">›</span>
+        <span class="st"><b>제안</b><span>공교육 도입 준비</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. 설계 결정 -->
+<section class="section">
+  <div class="wrap">
+    <span class="eyebrow reveal">① 설계 결정</span>
+    <h2 class="title reveal">용어를 가르치지 않고, 문장으로 체득하게</h2>
+    <p class="lead reveal">처음에는 ‘맥락·구체화·구조화’를 개념으로 설명하는 1차안을 끝까지 만들었습니다. 그런데 초등학생에게는 너무 어렵고 딱딱해서, 게임이나 체험이 아니라 글을 읽는 느낌이 강했습니다. 그래서 1차안을 갈아엎고, 단어의 뜻을 알려주는 대신 다양한 문장 형식을 보여주고 직접 바꿔보게 했습니다. 마지막 실습에서는 예시가 없어도 스스로 쓸 수 있도록 단계적으로 설계했습니다.</p>
+    <div class="reveal" style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:18px">
+      <div class="pc"><b>처음 시도 · 개념 설명</b><span>정의부터 가르치니 초등학생에게 어렵고 딱딱했고, 글을 읽는 느낌이었습니다.</span></div>
+      <div class="pc"><b>다시 설계 · 문장 체득</b><span>문장 형식을 보여주고 바꿔보게 한 뒤, 마지막에는 예시 없이 스스로 쓰도록 했습니다.</span></div>
+    </div>
+    <p class="lead reveal">캐릭터 ‘루미’는 그 자체가 AI입니다. 학생이 모험하며 AI 리터러시와 프롬프트를 익힐수록 루미도 함께 성장합니다. 저는 그 대화 시나리오와 프롬프트를 직접 작성했습니다. 정답을 주지 않고 학생이 직접 해보도록 이끄는 톤으로 썼습니다.</p>
+  </div>
+</section>
+
+<!-- 3. 직접 해보기 -->
+<section class="section">
+  <div class="wrap">
+    <span class="eyebrow reveal">직접 해보기</span>
+    <h2 class="title reveal">제가 설계한 방식, 직접 해보세요</h2>
+    <p class="lead reveal">아래는 그 수업 설계를 그대로 옮긴 미니 데모입니다. 칩을 골라 한 줄씩 더해보면, ‘누구에게·왜·어떻게’가 들어갈수록 답이 또렷해지는 것을 직접 느낄 수 있습니다.</p>
+    <div class="demo reveal">
+      <div class="demo-head"><b>나에게 맞는 답을 받는 문장 만들기</b><span>칩을 골라 한 줄씩 더하면, 프롬프트와 답이 함께 또렷해집니다.</span></div>
+      <div class="demo-body">
+        <div class="demo-col">
+          <h5>① 한 줄씩 골라보세요</h5>
+          <div class="pick"><div class="lab">누가</div><div class="opts" data-group="role">
+            <span class="opt" data-v="나는 초등학교 6학년이야.">초등 6학년</span>
+            <span class="opt" data-v="나는 로봇을 좋아하는 5학년이야.">로봇 좋아하는 5학년</span></div></div>
+          <div class="pick"><div class="lab">왜, 무엇을</div><div class="opts" data-group="task">
+            <span class="opt" data-v="과학 시간에 ‘광합성’을 발표해야 해.">광합성 발표</span>
+            <span class="opt" data-v="환경 포스터에 넣을 문구가 필요해.">환경 포스터 문구</span></div></div>
+          <div class="pick"><div class="lab">어떻게</div><div class="opts" data-group="form">
+            <span class="opt" data-v="3문장으로, 어려운 말은 빼고 설명해줘.">3문장·쉬운 말</span>
+            <span class="opt" data-v="이해를 돕는 예시도 하나 들어줘.">예시도 들어줘</span></div></div>
+        </div>
+        <div class="demo-col">
+          <h5>② 만들어진 문장과 답</h5>
+          <div class="pout" id="promptOut">왼쪽에서 한 줄씩 골라보세요.</div>
+          <div class="result"><span class="tag">예시 답 미리보기</span><div class="rtext" id="resultText">아직 고른 항목이 없습니다.</div></div>
+        </div>
+      </div>
+    </div>
+    <p class="lead reveal" style="margin-bottom:18px">그냥 ‘광합성 알려줘’라고만 하면 백과사전처럼 길고 어려운 답이 옵니다. 학생은 ‘맥락’이라는 단어를 한 번도 듣지 않고도, 칩을 더해보며 왜 답이 달라지는지 스스로 알아챕니다.</p>
+    <div class="princ3 reveal">
+      <div class="pc"><b>단어 대신 문장</b><span>어려운 용어 없이, 바로 쓸 수 있는 문장으로</span></div>
+      <div class="pc"><b>비교로 체감</b><span>있을 때와 없을 때의 답 차이를 직접 보게</span></div>
+      <div class="pc"><b>직접 조작</b><span>고르고 바꾸며 손으로 익히게</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. 직접 개발 -->
+<section class="section">
+  <div class="wrap">
+    <span class="eyebrow reveal">② 개발</span>
+    <h2 class="title reveal">기획에서 멈추지 않고, 직접 만들었습니다</h2>
+    <p class="lead reveal">설계만 넘기지 않았습니다. 먼저 데모를 만들어 본 뒤, 개발자분이 환경과 브랜치를 세팅해 주신 위에서 저는 Codex와 Claude로 바이브코딩해 프로그램을 직접 개발했습니다. 막히는 부분은 개발자와 협업했습니다.</p>
+    <div class="vs reveal">
+      <div class="pc before"><b>기획안만 넘겼다면</b><span>설계 의도는 문서만으로 온전히 전해지지 않습니다. 제가 머릿속에 그린 흐름과 다르게 구현되거나, part 2 실습에서 part 3로 넘어가는 연결이 어긋나 학생이 흐름을 놓쳤을 수 있습니다.</span></div>
+      <div class="vsx">→</div>
+      <div class="pc after"><b>직접 개발했기에</b><span>part1과 part3를 기획하고 개발한 팀원들과 개념 설계와 흐름을 잇기 위해 계속 협업하며, part2의 프롬프트 실습이 part3의 바이브코딩으로 자연스럽게 이어지도록 맞췄습니다.</span></div>
+    </div>
+    <div class="builtbox reveal">
+      <div class="bk">직접 만든 것</div>
+      <div class="items">
+        <span class="bi">동작 데모로 설계를 먼저 화면화</span>
+        <span class="bi">part 2 · 프롬프트 실습 구현</span>
+        <span class="bi">part 2 → part 3 연결 설계·구현</span>
+        <span class="bi">Codex · Claude로 바이브코딩</span>
+      </div>
+    </div>
+    <div class="partflow reveal">
+      <div class="pstep"><div class="pball">part 1</div><div class="plabel">생성형 AI<br/>리터러시</div></div>
+      <div class="parr">›</div>
+      <div class="pstep mine"><div class="pball">part 2</div><div class="plabel">프롬프트<br/>리터러시</div><span class="pmine">담당 파트</span></div>
+      <div class="parr">›</div>
+      <div class="pstep"><div class="pball">part 3</div><div class="plabel">바이브코딩</div></div>
+    </div>
+    <p class="note reveal" style="text-align:center;max-width:none">루미는 part 1·2·3으로 이어지는 프로그램입니다. 저는 <b>part 2(프롬프트 리터러시)</b>를 맡았고,<br/>part 1에서 자연스럽게 이어받아 part 3 바이브코딩으로 넘어가도록 <b>앞뒤 연결까지 직접 설계</b>했습니다.</p>
+  </div>
+</section>
+
+<!-- 5. 검증·개선 -->
+<section class="section">
+  <div class="wrap">
+    <span class="eyebrow reveal">③ 검증과 개선</span>
+    <h2 class="title reveal">가설을 세우고, 파일럿으로 확인해 고쳤습니다</h2>
+    <p class="lead reveal"><b>처음 가설은 ‘스토리의 개연성이 몰입을 만든다’</b>였습니다. 이 가설을 직접 운영한 파일럿 두 번으로 확인하고 고쳤습니다.</p>
+    <div class="ptable reveal">
+      <div class="prow pt-head"><div></div><div>1차 파일럿</div><div>2차 파일럿</div></div>
+      <div class="prow"><div class="rk">대상·규모</div><div>초3~중1 · 7명</div><div>초3~초5 · 6명</div></div>
+      <div class="prow"><div class="rk">무엇을 봤나</div><div>스토리 개연성이 몰입을 만드는가</div><div>스토리를 줄이고 인터랙션에 집중하면 어떤가</div></div>
+      <div class="prow"><div class="rk">발견</div><div>스토리보다 <b>직접 만들고 결과를 보는 순간</b>에 더 몰입</div><div>스토리를 과감히 줄이고 인터랙션에 집중하니 <b>집중·흥미·재미가 크게 상승</b></div></div>
+      <div class="prow"><div class="rk">반영</div><div>인터랙션 중심으로 방향 전환</div><div>스토리보다 <b>모듈화</b><br/>→ 더 많은 학교·기관에 유연하게 들어가도록 2~8차시로 구성</div></div>
+    </div>
+    <div class="pivot reveal"><div class="pk">가설이 바뀐 지점</div><p>처음엔 <b>‘스토리의 개연성이 몰입을 만든다’</b>고 봤지만, 파일럿에서 아이들의 몰입을 좌우한 건 <b>‘직접 해보는 재미’</b>였습니다. 그래서 스토리 비중을 낮추고, 더 많은 학교·기관에 유연하게 들어가도록 2~8차시로 모듈화했습니다.</p></div>
+  </div>
+</section>
+
+<!-- 6. 결과물 -->
+<section class="section">
+  <div class="wrap">
+    <span class="eyebrow reveal">결과물</span>
+    <h2 class="title reveal">그래서 루미는</h2>
+    <p class="lead reveal">흩어져 있던 AI 교육을 최대 8차시 모듈형으로 묶어, 학교 상황에 맞게 골라 쓸 수 있게 정리했습니다.</p>
+    <div class="modules reveal">
+      <div class="mod"><span class="cha">part 1</span><h3>생성형 AI 리터러시</h3><ul><li>생성형 AI의 정의와 특징</li><li>생성형 AI의 한계와 윤리</li></ul></div>
+      <div class="mod"><span class="cha">part 2</span><h3>프롬프트 리터러시</h3><ul><li>프롬프트의 정의와 특징</li><li>프롬프트 실습</li></ul></div>
+      <div class="mod"><span class="cha">part 3</span><h3>바이브코딩</h3><ul><li>아이디어 구상</li><li>바이브코딩 실습</li></ul></div>
+    </div>
+    <div class="safety reveal" style="margin-bottom:18px">
+      <div class="sf"><b>실시간 모니터링</b><br/>학생이 쓴 프롬프트와 AI 응답을 운영자 대시보드에서 바로 확인합니다.</div>
+      <div class="sf"><b>유해 메시지 자동 차단</b><br/>학습에 부적절한 표현과 응답은 시스템이 걸러냅니다.</div>
+    </div>
+    <a class="award reveal" href="https://aichallenge4all.or.kr/competitions/click-on-ai" target="_blank" rel="noopener">
+      <div class="award-seal" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+      </div>
+      <div class="award-body">
+        <span class="award-eyebrow">전국 단위 AI 챌린지</span>
+        <b>2026 클릭온 AI 시즌1 선정작</b>
+        <span class="award-desc">과학기술정보통신부·교육부·한국과학창의재단이 주최하는 전국 단위 AI 챌린지입니다.<br/>옛 ‘코딩파티’를 잇는 행사로, 전국에서 모인 작품 가운데 루미가 선정되었습니다.</span>
+        <span class="award-link">aichallenge4all.or.kr/competitions/click-on-ai <span class="arr">↗</span></span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- 7. 확장 -->
+<section class="section">
+  <div class="wrap">
+    <span class="eyebrow reveal">확장</span>
+    <h2 class="title reveal">학교에 닿기까지 제가 한 것</h2>
+    <p class="lead reveal">만든 데서 끝내지 않았습니다. 학교가 도입할 수 있도록 근거와 제안을 직접 준비했습니다.</p>
+    <div class="row3b reveal">
+      <div class="mini"><h3>공교육 제안서 직접 작성</h3><ul><li>필요성·커리큘럼·체험형·모듈형·운영·회사 소개까지 제안서를 직접 작성</li><li>교장·교사 등 의사결정자가 보는 관점으로 구성</li></ul></div>
+      <div class="mini"><h3>경쟁사 분석 도구 제작</h3><ul><li>HTML로 7축 비교 분석 도구를 직접 제작</li><li>루미가 들어갈 빈틈을 확인</li></ul></div>
+      <div class="mini"><h3>시장 조사 · 수도권 100곳</h3><ul><li>인천 40 · 서울 50 · 경기 10개 초등학교를 조사</li><li>자체 평가서 · 운영 계획안 · 지출(계획)보고서를 직접 분석</li><li>쓰는 에듀테크와 프로그램 수주 방식을 파악해 진입 지점을 설정</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. 배움 -->
+<section class="section">
+  <div class="wrap">
+    <h2 class="title reveal">이 프로젝트로 배운 것</h2>
+    <div class="case reveal"><div class="lbl">설계</div><div class="body"><p>어려운 개념일수록, 잘 설명하는 것보다 <b>직접 해보고 싶어지는 순간</b>을 설계하는 게 중요하다는 걸 배웠습니다. ‘맥락·구체화’ 같은 용어를 한 번도 쓰지 않고 가르쳐 보니, 콘텐츠의 성패는 얼마나 잘 설명했는지가 아니라 <b>학습자가 얼마나 흥미와 재미를 느끼고, 직접 해보고 싶은 마음이 드는지</b>에 달려 있었습니다.</p></div></div>
+    <div class="case reveal"><div class="lbl">검증</div><div class="body"><p>기획자의 확신과 학습자의 반응은 달랐습니다. 저는 스토리를 확신했지만, 아이들은 인터랙션에서 몰입했습니다. 그래서 이제는 만들고 끝내지 않습니다. <b>A/B 테스트와 파일럿 테스트 같은 검증 단계를 꼭 거쳐 디벨롭</b>하고, <b>무엇이 틀렸는지, 어떻게 틀렸고 어떻게 해결했는지를 공부하며 기록</b>해 다음 콘텐츠로 이어갑니다.</p></div></div>
+    <div class="case reveal"><div class="lbl">확장</div><div class="body"><p>잘 만든 콘텐츠가 저절로 교실에 닿지는 않습니다. <b>수도권 100곳을 직접 조사하며</b>, 어떻게 하면 이 프로그램이 한 번이라도 더 쓰일 수 있을지 고민했습니다. 학교가 무엇을 보고 도입을 결정하는지(자체 평가서·예산·수주 구조)를 파악해, <b>학교가 검토할 수 있는 공교육 제안서를 직접 작성</b>했습니다.</p></div></div>
+    <div class="case reveal"><div class="lbl">엘리스에서</div><div class="body"><p>사용자 관점에서 학습 흐름과 난이도를 설계하고, A/B·파일럿으로 검증하며 고치고, 만든 콘텐츠를 현장에 닿게 만드는 시야까지 — <b>루미에서 기획부터 제안까지 처음부터 끝까지 돌려본 이 사이클</b>을, 전국 교실에 쓰이는 엘리스 K12 콘텐츠에 그대로 가져가 더 많은 학습자에게 <b>‘직접 해보는 배움’</b>을 전하고 싶습니다.</p></div></div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="casenav">
+    <a href="../index.html#projects">← 프로젝트 목록</a>
+    <a href="blockcoding.html">다음: 블록코딩 5주 →</a>
+  </div>
+</div>
+
+<footer>© 2026 민세진 · 엘리스 K12 콘텐츠 제작자 지원 포트폴리오</footer>
+<script src="../assets/app.js"></script>
+</body>
+</html>
